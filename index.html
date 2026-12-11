@@ -18,6 +18,7 @@
 <script type="text/x-mathjax-config">MathJax.Hub.Config ( {tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']] }} );</script>
 <script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Silva_research_webpage" />
   <title>E. Silva - Home</title>
   <link rel="stylesheet" href="style.css" type="text/css">
@@ -26,10 +27,10 @@
 </head>
 
 
-<body style="background-color: #f7dcee">
+<body class="responsive" style="background-color: #f7dcee">
    <div id="movingblock2"> 
    <div id="header_in2">
-<br><p style="font-size: 35pt; font-weight:normal; letter-spacing: 1px; margin: auto; text-align: center;">Eduardo Silva </p>
+<br><p class="site-title">Eduardo Silva </p>
 </div>
   </div>
   <!-- *********  Header  ********** -->
@@ -59,29 +60,31 @@
 
 
 
-<img class="image mainimg" src="images/sisoy.jpg" alt=" " title="profile_pic" height="550"/>
+<img class="image mainimg" src="images/sisoy.jpg" alt=" " title="profile_pic" width="259" height="550"/>
 
-   <p style=" font-size: 20pt" id="header1"> 
+   <p class="intro" id="header1"> 
     I am a postdoctoral researcher at the Institut für Mathematische Stochastik at the <a href="https://www.uni-muenster.de/MathematicsMuenster/index.shtml">University of Münster</a> (Germany), under the mentorship of <a href="https://www.uni-muenster.de/IVV5WS/WebHop/user/kerrd/index.html">David Kerr</a> and <a href="https://www.uni-muenster.de/Stochastik/en/Arbeitsgruppen/Mukherjee/">Chiranjib Mukherjee</a>.
     I did my PhD at the <a href="https://www.math.ens.psl.eu/"> Département de Mathématiques et Applications (DMA)</a> of École Normale Supérieure (Paris, France), under the direction of <a href=https://sites.google.com/site/annaerschler/  >Anna Erschler</a>. <br> <br> <b> I am currently on the job market. </b>
-    <br><br> <img src="images/oberwolfach1.png" height="450" />
-    <img  src="images/yo_mont.jpg" height="450"/>
-   <!-- Transparent clickable box -->
-    <a href="images/ungrupo.jpg"
+   </p>
+   <!-- The two photos share one row and shrink together on narrow screens.
+        --ratio is each photo's width/height in pixels (keeps both the same height). -->
+   <div class="photo-row">
+    <img src="images/oberwolfach1.png" width="523" height="450" style="--ratio: 1216/1047" />
+    <img  src="images/yo_mont.jpg" width="600" height="450" style="--ratio: 1280/960"/>
+   </div>
+   <!-- Transparent clickable box (switched off on phones, see .hidden-link in style.css) -->
+    <a href="images/ungrupo.jpg" class="hidden-link"
        style="
          position: absolute;
          top: 220px;   /* adjust vertical position */
          left: 100px;  /* adjust horizontal position */
          width: 100px;
          height: 100px;
-         display: block;
          background: rgba(255,255,255,0);
        ">
     </a>
- 
- <br>
     <hr>
-<p style="font-size: 18pt">
+<p class="interests">
 I am interested in applications of probabilistic tools to group theory, and in how measurable dynamics can help us understand algebraic and geometric properties of groups. One of my main focuses is studying the asymptotic behavior of random walks on countable groups, particularly the identification of their<b> Poisson boundaries</b>. In relation to this, I am also interested in <b>entropy</b>, both for random walks and dynamical systems.
   I am also working on <b>stationary dynamics</b>, especially its applications to the study of C*-simplicity and its connections with operator algebras. Another part of my work concerns <b>cost and sofic dimension</b>, particularly in the setting of sofic groups. I am interested in how these invariants relate to &ell;<sup>2</sup>-homology, and in how finite approximations of groups and their actions can be used to study them.
 </p>
@@ -97,15 +100,15 @@ I am interested in applications of probabilistic tools to group theory, and in h
     </p>-->
 
 	  <br>
-<div style="text-align: left; margin: 20px;">
-    <p style="font-size: 2em;">
+<div class="news">
+    <p class="news-lead">
     This semester I am participating on an <a href="https://stalder.pages.math.cnrs.fr/recherche/gt-groupes-non-sofiques/">online reading group on the existence of non-sofic groups </a> (in french). Talks are recorded!
     </p>
- <p style="font-size: 2em;">
+ <p class="news-lead">
     Next semester I will organize a reading group on <a href="https://annals.math.princeton.edu/2017/185-3/p01/">growth of L^2 invariants along finite coverings</a>.
     </p>
-    <p style="font-size: 1.8em;">I also (sometimes) attend and (always) recommend the following seminars:</p>
-    <ul style="font-size: 1.5em;">
+    <p class="news-sub">I also (sometimes) attend and (always) recommend the following seminars:</p>
+    <ul class="seminar-list">
 	    <li> <a href="https://www.uni-muenster.de/OpAlg/en/opalgwinter.html">Oberseminar Operator Algebras and Non-commutative Geometry</a> (Münster).
 		 </li>
 		 <li><a href="https://www.uni-muenster.de/Stochastik/Events/Oberseminar/oberseminar.shtml">Oberseminar Probability</a> (Münster).
@@ -133,23 +136,23 @@ I am interested in applications of probabilistic tools to group theory, and in h
 
 </table>
 -->
-<table style=" font-size: 14pt" >
+<table class="contact">
 <tr><td><bold>Emails:</bold> eduardo.silva@uni-muenster.de / eduardo.silva@ug.uchile.cl / edosilvamuller@gmail.com</td> </tr>
 <tr><td><bold>Pronouns:</bold> He/Him</td> </tr>
 <tr><td><bold>Office:</bold> Room 130.012, Orléans-Ring 10, 48149 Münster, Germany</td> </tr>
 </table>
 <br>
-<table style=" font-size: 13pt" >
+<table class="footnote">
 <tr><td><bold>Footnote:</bold> My full name is "Eduardo Alejandro Silva Müller", but (outside of formal documents) I only use "Eduardo Silva".</td> </tr>
 </tr>
 </table>
 
 
 </div>
-<a href="images/dinosaurcat.jpg" style="position:absolute; top:545px; left:1680px; width:200px; height:200px; display:transparent"></a>
+<a href="images/dinosaurcat.jpg" class="hidden-link" style="position:absolute; top:545px; right:40px; width:200px; height:200px;"></a>
 
 
-<p style="font-size: 10pt; font-weight:normal; text-align: center;" id ="fecha_actual"></p>
+<p class="last-modified" id ="fecha_actual"></p>
 <script>
 var d = new Date(document.lastModified); 
 document.getElementById("fecha_actual").innerHTML = 'Last modified on '+ d;

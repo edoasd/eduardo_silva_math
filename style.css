@@ -310,3 +310,205 @@ a.show:focus ~ blockquote {display:inline-block;}
         align-items: center;
     }
 }
+
+/* ==========================================================================
+   Responsive layout (phones, tablets, narrow windows)
+   --------------------------------------------------------------------------
+   Only used by pages that have
+       <meta name="viewport" content="width=device-width, initial-scale=1">
+   in the <head> and class="responsive" on <body>   (currently: index.html).
+   Pages without that class are not affected by anything below.
+
+   On a wide screen everything keeps its original size; things only start to
+   shrink once the window is too narrow for them.
+   ========================================================================== */
+
+body.responsive {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* ----- Home page text: the old inline sizes are now the upper limits ----- */
+
+.responsive .site-title {
+  font-size: 35pt;
+  font-weight: normal;
+  letter-spacing: 1px;
+  margin: auto;
+  text-align: center;
+}
+
+.responsive .intro         { font-size: clamp(18px, 2.19vw, 20pt); }
+.responsive .interests     { font-size: clamp(17px, 1.97vw, 18pt); }
+.responsive .news          { text-align: left; margin: 20px; }
+.responsive .news-lead     { font-size: clamp(20px, 2.8vw, 2em); }
+.responsive .news-sub      { font-size: clamp(19px, 2.52vw, 1.8em); }
+.responsive .seminar-list  { font-size: clamp(17px, 2.1vw, 1.5em); }
+.responsive #footer table.contact  { font-size: clamp(15px, 1.53vw, 14pt); }
+.responsive #footer table.footnote { font-size: clamp(14px, 1.42vw, 13pt); }
+.responsive .last-modified { font-size: 10pt; font-weight: normal; text-align: center; }
+
+/* ----- Home page photos ----- */
+
+/* profile picture: 550px tall on a wide screen, smaller on narrow ones */
+.responsive .mainimg {
+  width: auto;
+  height: clamp(300px, 45vw, 550px);
+}
+
+/* the two photos under the intro: side by side, 450px tall when there is
+   room, otherwise they shrink together and stay the same height */
+.responsive .photo-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 31px 0 34px 0;
+}
+.responsive .photo-row img {
+  flex: calc(var(--ratio, 1.3)) 1 0%;
+  min-width: 0;
+  max-width: calc(450px * var(--ratio, 1.3));
+  height: auto;
+}
+
+/* ----- Shared blocks ----- */
+
+.responsive #footer {
+  width: auto;
+  max-width: 1200px;
+}
+
+.responsive #title_top_in {
+  width: auto;
+  max-width: 960px;
+}
+
+/* menu: letters and spacing shrink a little before the entries stop fitting */
+.responsive #menu ul li a {
+  font-size: clamp(16px, 2.6vw, 130%);
+  padding-left: clamp(10px, 2.6vw, 25px);
+  padding-right: clamp(10px, 2.6vw, 25px);
+}
+
+/* ----- Small screens: compact header -----
+   (also used when the window is very low, e.g. a phone held sideways) */
+@media (max-width: 768px), (max-height: 520px) {
+
+  /* the name scrolls away with the page, the menu bar stays at the top */
+  .responsive #movingblock2 {
+    position: static;
+  }
+  .responsive #header_in2 {
+    height: auto;
+    padding: 14px 12px 12px 12px;
+    box-sizing: border-box;
+  }
+  .responsive #header_in2 br {
+    display: none;
+  }
+  .responsive .site-title {
+    font-size: clamp(26px, 7.5vw, 32px);
+  }
+  .responsive #movingblock {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    padding-top: 0;
+  }
+  .responsive #header_in {
+    height: auto;
+  }
+
+  /* four equal tabs; the long names wrap onto two lines */
+  .responsive #menu {
+    right: 0;
+  }
+  .responsive #menu ul {
+    display: flex;
+  }
+  .responsive #menu ul li {
+    float: none;
+    display: flex;
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  .responsive #menu ul li a {
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    height: auto;
+    min-height: 48px;
+    padding: 6px 5px;
+    font-size: clamp(12px, 3.4vw, 16px);
+    letter-spacing: 0.3px;
+    line-height: 1.2;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .responsive #title_top {
+    height: 6px;
+  }
+
+  .responsive #content {
+    padding-top: 12px;
+  }
+
+  /* the invisible links are placed for a desktop window; on a touch screen
+     they would sit on top of the text, so they are switched off here */
+  .responsive .hidden-link {
+    display: none;
+  }
+}
+
+/* ----- Small screens: page content ----- */
+@media (max-width: 768px) {
+
+  .responsive #content {
+    width: auto;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-bottom: 24px;
+  }
+
+  .responsive .mainimg {
+    height: auto;
+    width: clamp(118px, 36vw, 163px);
+    margin: 4px 0 12px 16px;
+  }
+
+  .responsive .photo-row {
+    margin: 0 0 22px 0;
+  }
+
+  .responsive #footer > br:first-child {
+    display: none;
+  }
+  .responsive .news {
+    margin: 0;
+  }
+  .responsive .seminar-list {
+    padding-left: 1.15em;
+  }
+  .responsive .seminar-list li {
+    margin-bottom: 0.45em;
+  }
+  .responsive #footer table.contact,
+  .responsive #footer table.footnote {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* phones: the two photos go one under the other, full width */
+@media (max-width: 520px) {
+  .responsive .photo-row {
+    display: block;
+  }
+  .responsive .photo-row img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin-bottom: 8px;
+  }
+}
