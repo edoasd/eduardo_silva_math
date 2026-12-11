@@ -316,8 +316,8 @@ a.show:focus ~ blockquote {display:inline-block;}
    --------------------------------------------------------------------------
    Only used by pages that have
        <meta name="viewport" content="width=device-width, initial-scale=1">
-   in the <head> and class="responsive" on <body>   (currently: index.html).
-   Pages without that class are not affected by anything below.
+   in the <head> and class="responsive" on <body>   (all pages that use this
+   file). A page without that class is not affected by anything below.
 
    On a wide screen everything keeps its original size; things only start to
    shrink once the window is too narrow for them.
@@ -369,6 +369,14 @@ body.responsive {
   min-width: 0;
   max-width: calc(450px * var(--ratio, 1.3));
   height: auto;
+}
+
+/* ----- Lists on the Research and Conferences pages ----- */
+
+/* the line(s) under a list entry (journal, talk title, ...): a real indented
+   block, so that long lines keep their indent when they wrap */
+.responsive .indent {
+  padding-left: 73px;
 }
 
 /* ----- Shared blocks ----- */
@@ -470,6 +478,37 @@ body.responsive {
     padding-left: 18px;
     padding-right: 18px;
     padding-bottom: 24px;
+    font-size: 17px;
+  }
+
+  /* bullets sit inside the page instead of on the screen edge */
+  .responsive #content li {
+    margin-left: 1.15em;
+  }
+  .responsive .indent {
+    padding-left: 1.5em;
+  }
+
+  .responsive #content h1 {
+    font-size: 1.7em;
+  }
+  .responsive #content h2 {
+    font-size: 1.35em;
+  }
+  /* section titles on the Research page (were fixed at 500px wide) */
+  .responsive .listita_bonita {
+    width: auto;
+    font-size: 1.35em;
+  }
+
+  /* winners: as many photos per row as fit (two on a phone) */
+  .responsive .winners {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 18px 14px;
+  }
+  .responsive .winner img {
+    width: 100%;
   }
 
   .responsive .mainimg {
@@ -487,9 +526,6 @@ body.responsive {
   }
   .responsive .news {
     margin: 0;
-  }
-  .responsive .seminar-list {
-    padding-left: 1.15em;
   }
   .responsive .seminar-list li {
     margin-bottom: 0.45em;
