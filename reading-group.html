@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Growth of L²-Invariants and Torsion Homology of Lattices — Reading Group 2027</title>
+
+  <style>
+    body {
+      max-width: 60rem;
+      margin: 0 auto;
+      padding: 3rem 1.25rem;
+      background: white;
+      color: #222;
+      font: 16pt/1.45 Helvetica, Arial, sans-serif;
+    }
+
+    a { color: #792359; text-underline-offset: 0.18em; }
+    a:hover { color: black; }
+    p { margin: 0; }
+
+    .details {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.25rem 1rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(32px, 4.5vw, 35pt);
+      font-weight: normal;
+      letter-spacing: 1px;
+      line-height: 1.14;
+      text-wrap: balance;
+    }
+
+    h2 { margin: 2rem 0 0.5rem; font-size: 1.5em; }
+    h3 { display: inline; font-size: 1.05em; line-height: 1.4; }
+
+    table { margin-top: 0.75rem; border-collapse: collapse; }
+    th, td { padding: 0.15rem 1.25rem 0.15rem 0; vertical-align: top; }
+    th { text-align: left; font-weight: normal; white-space: nowrap; }
+    td { padding-right: 0; }
+    td[colspan] { padding-top: 0.75rem; }
+
+    ol { margin: 0; padding: 0; list-style-position: inside; }
+    li { padding: 1.15rem 0; border-top: 1px solid #dedede; }
+    li::marker { font-weight: bold; }
+    li p { margin-top: 0.35rem; text-wrap: pretty; }
+    .details { color: #606060; font-size: 0.9em; }
+
+    @media (max-width: 768px) {
+      body { padding: 1.5rem 18px; font-size: 17px; }
+      h1 { font-size: clamp(26px, 7.5vw, 32px); }
+      h2 { font-size: 1.35em; }
+      th { padding-right: 0.75rem; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Reading group: Growth of <i>L</i>²‑Invariants and Torsion Homology of Lattices</h1>
+  </header>
+
+  <main>
+    <h2>Schedule</h2>
+    <p>Meeting times and place to be announced.</p>
+
+    <table>
+      <tr>
+        <th scope="row">Lectures 1–6</th>
+        <td>Preliminaries</td>
+      </tr>
+      <tr>
+        <th scope="row">Lectures 7–11</th>
+        <td>Paper: Abért, Bergeron, Biringer, Gelander, Nikolov, Raimbault and Samet</td>
+      </tr>
+      <tr>
+        <td colspan="2"><em>If there is enough time/motivation</em></td>
+      </tr>
+      <tr>
+        <th scope="row">Lectures 12–15</th>
+        <td>Log-torsion growth</td>
+      </tr>
+      <tr>
+        <th scope="row">Lectures 16–17</th>
+        <td>Poisson processes, fixed price and torsion in first homology</td>
+      </tr>
+    </table>
+
+    <h2>Lectures</h2>
+    <!--
+      Each lecture is one <li> block. Edit the title, topics and speaker below.
+      When dates are fixed, replace "Speaker : TBD" with "Name · 15 April".
+      Put new PDFs in the reading-group folder and change the corresponding href.
+      The #page links open a shared PDF at the start of the second lecture.
+    -->
+    <ol>
+      <!-- Part I. Preliminaries -->
+
+      <li id="lecture-1">
+        <h3>Semisimple Lie groups and Riemannian symmetric spaces</h3>
+        <p>Cartan and Iwasawa decompositions, restricted roots, real rank and the Howe–Moore theorem.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talks-1-2.pdf">lecture notes</a>
+        </p>
+      </li>
+
+      <li id="lecture-2">
+        <h3>Lattices in semisimple Lie groups and locally symmetric spaces</h3>
+        <p>Borel density, the Margulis lemma, the thick–thin decomposition, property (T) and rigidity in higher rank.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talks-1-2.pdf#page=10">lecture notes</a>
+        </p>
+      </li>
+
+      <li id="lecture-3">
+        <h3>Arithmetic groups I</h3>
+        <p>Rational forms, examples of arithmetic lattices, compactness criteria, strong approximation and the congruence subgroup property.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talks-3-4.pdf">lecture notes</a>
+        </p>
+      </li>
+
+      <li id="lecture-4">
+        <h3>Arithmetic groups II</h3>
+        <p>Reduction theory, parabolic subgroups, the rational Tits building, the Borel–Serre bordification and unipotent lattices.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talks-3-4.pdf#page=16">lecture notes</a>
+        </p>
+      </li>
+
+      <li id="lecture-5">
+        <h3><i>L</i>²-invariants and the Cheeger–Müller theorem</h3>
+        <p>Von Neumann dimension, <i>L</i>²-Betti numbers, Lück’s approximation theorem, analytic torsion and the Bergeron–Venkatesh conjecture.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talk-5.pdf">lecture notes</a>
+        </p>
+      </li>
+
+      <li id="lecture-6">
+        <h3>Cost, rank gradient and Farber sequences</h3>
+        <p>Orbit equivalence, graphings, fixed price, Gaboriau’s results on cost and the Abért–Nikolov theorem.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talk-6.pdf">lecture notes</a>
+        </p>
+      </li>
+
+      <!-- Part II. Abért, Bergeron, Biringer, Gelander, Nikolov, Raimbault and Samet -->
+
+      <li id="lecture-7">
+        <h3>Invariant random subgroups and Benjamini–Schramm convergence</h3>
+        <p>The Chabauty topology, random stabilisers, Borel density and the geometry around a random point in a quotient.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talk-7.pdf">lecture notes</a>
+        </p>
+      </li>
+
+      <li id="lecture-8">
+        <h3>Invariant random subgroups in higher rank and congruence lattices</h3>
+        <p>Stabiliser rigidity, property (T), injectivity radius and bounds on the thin part of congruence quotients.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talk-8.pdf">lecture notes</a>
+        </p>
+      </li>
+
+      <li id="lecture-9">
+        <h3>Spectral approximation and limit multiplicities</h3>
+        <p>Plancherel measure, Sauvageot’s density principle, convergence of multiplicities and normalised Betti numbers.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talk-9.pdf">lecture notes</a>
+        </p>
+      </li>
+
+      <li id="lecture-10">
+        <h3>Heat kernels in rank one and Betti numbers of hyperbolic manifolds</h3>
+        <p>Heat kernels on differential forms, estimates near short geodesics, cusps and Dehn filling in dimension three.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talk-10.pdf">lecture notes</a>
+        </p>
+      </li>
+
+      <li id="lecture-11">
+        <h3>Exotic invariant random subgroups in rank one</h3>
+        <p>Limit sets, random trees of pairs of pants, doubly degenerate surface groups and gluing constructions.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talk-11.pdf">lecture notes</a>
+        </p>
+      </li>
+
+      <!-- Part III. Log-torsion growth -->
+
+      <li id="lecture-12">
+        <h3>Twisted torsion growth and the Bergeron–Venkatesh conjecture</h3>
+        <p>Strongly acyclic coefficients, explicit <i>L</i>²-torsion and the role of uniform discreteness in Benjamini–Schramm convergence.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talk-12.pdf">lecture notes</a>
+        </p>
+      </li>
+
+      <li id="lecture-13">
+        <h3>Rank gradient, combinatorial cost and torsion in right-angled lattices</h3>
+        <p>Farber sequences, sofic approximations, graph rewirings and estimates for torsion in first homology.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talk-13.pdf">lecture notes</a>
+        </p>
+      </li>
+
+      <li id="lecture-14">
+        <h3>Effective rebuilding and bounds on torsion</h3>
+        <p>Gabber’s bound, control of boundary maps, Geoghegan’s rebuilding lemma and examples from nilpotent groups.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talk-14.pdf">lecture notes</a>
+        </p>
+      </li>
+
+      <li id="lecture-15">
+        <h3>Cheap rebuilding and torsion growth of arithmetic groups</h3>
+        <p>Farber neighbourhoods, actions on the Tits building and applications to arithmetic lattices and mapping class groups.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talk-15.pdf">lecture notes</a>
+        </p>
+      </li>
+
+      <!-- Part IV. Poisson processes, fixed price and torsion in first homology -->
+
+      <li id="lecture-16">
+        <h3>Point processes and fixed price in higher rank</h3>
+        <p>Poisson processes, Palm measures, ideal Poisson–Voronoi tessellations and vanishing rank gradient.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talk-16.pdf">lecture notes</a>
+        </p>
+      </li>
+
+      <li id="lecture-17">
+        <h3>First-homology torsion in higher rank and open problems</h3>
+        <p>Slutsky’s sparse random covers, torsion bounds, hyperbolic 3-manifolds and open questions on homology growth.</p>
+        <p class="details">
+          Speaker : TBD
+          <a href="reading-group/notes-talk-17.pdf">lecture notes</a>
+        </p>
+      </li>
+    </ol>
+  </main>
+</body>
+</html>
